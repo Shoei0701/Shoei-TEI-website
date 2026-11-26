@@ -518,386 +518,386 @@
          <div type="waka" xml:id="waka1">
             <head facs="#p001">一　桐壺</head><p>
             <said  who="桐壺" toWhom="左大臣"><lg type="tanka">
-               <l xml:id="waka1_kami" facs="#zone_wd1_2mn_jgc">いときなき　初元ゆひに　長き世を</l>
-               <l xml:id="waka1_shimo" facs="#zone_sdm_2mn_jgc">契る心は　結ひこめはや</l>
+               <l xml:id="waka1_kami" facs="#zone_wd1_2mn_jgc">いとけなき　初もとゆひの　ながきよを</l>
+               <l xml:id="waka1_shimo" facs="#zone_sdm_2mn_jgc">ちぎるこゝろは　むすびそめづや</l>
             </lg></said></p> 
          </div>      
          <div type="waka" xml:id="waka2">
             <head facs="#p002">二　帚木</head><p>
             <said who="空蝉" toWhom="光源氏"><lg type="tanka">
-                  <l xml:id="waka2_kami" facs="#zone_nl3_2yl_3gc">数ならぬ　ふせやにおふる　名の憂さに</l>
-               <l xml:id="waka2_shimo" facs="#zone_zhx_2yl_3gc">あるにもあらす　消ゆる帚木</l>
+                  <l xml:id="waka2_kami" facs="#zone_nl3_2yl_3gc">かつならぬ　ふせやにおふる　名のうさに</l>
+               <l xml:id="waka2_shimo" facs="#zone_zhx_2yl_3gc">あるにもあらで　きゆるはゝきゞ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka3">
             <head facs="#p003">三　空蝉（うつせみ）</head><p>
             <said who="光源氏" toWhom="空蝉"><lg type="tanka">
-               <l xml:id="waka3_kami" facs="#zone_d1c_5yl_3gc">空蝉の　身をかへてけり　木のもとに</l>
+               <l xml:id="waka3_kami" facs="#zone_d1c_5yl_3gc">うつせみの　身をかへてけり　木のもとに</l>
                <l xml:id="waka3_shimo" facs="#zone_kq4_5yl_3gc">なを人からの　なつかしきかな</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka4">
             <head facs="#p004">四　夕顔</head><p>
             <said who="光源氏" toWhom="夕顔"><lg type="tanka">
-               <l xml:id="waka4_kami" facs="#zone_fqs_5zl_3gc">寄りてこそ　それかとも見め　たそかれに</l>
-               <l xml:id="waka4_shimo" facs="#zone_qkg_vzl_3gc">ほのぼの見ゆる　花の夕顔</l>
+               <l xml:id="waka4_kami" facs="#zone_fqs_5zl_3gc">よりてこそ　それかともみめ　たそがれに</l>
+               <l xml:id="waka4_shimo" facs="#zone_qkg_vzl_3gc">ほのぐ見ゆる　はなのゆふがほ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka5">
             <head facs="#p005">五　若紫</head><p>
             <said who="光源氏" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka5_kami" facs="#zone_hjb_41m_3gc">手に摘みて　いつしかも見む　紫の</l>
-               <l xml:id="waka5_shimo" facs="#zone_cs4_41m_3gc">根にかよひける　野辺の若草</l>
+               <l xml:id="waka5_kami" facs="#zone_hjb_41m_3gc">てにつみて　いつしかも見ん　むらさきの</l>
+               <l xml:id="waka5_shimo" facs="#zone_cs4_41m_3gc">ねにかよひける　のべのわかくさ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka6">
             <head facs="#p006">六　末摘花</head><p>
                <said who="光源氏" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka6_kami" facs="#zone_dfr_3bm_3gc">なつかしき　色ともなしに　何にこの</l>
-               <l xml:id="waka6_shimo" facs="#zone_tld_jbm_3gc">すゑつむ花を　袖に触れけむ</l>
+               <l xml:id="waka6_kami" facs="#zone_dfr_3bm_3gc">なつかしき　いろともなしに　なにゝこの</l>
+               <l xml:id="waka6_shimo" facs="#zone_tld_jbm_3gc">すへつむはなを　そでにふれけん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka7">
             <head facs="#p007">七　紅葉賀</head><p>
             <said who="光源氏" toWhom="藤壺の宮"><lg type="tanka">
-               <l xml:id="waka7_kami" facs="#zone_ktz_1cm_3gc">物思ふに　立ち舞ふへくも　あらぬ身の</l>
-               <l xml:id="waka7_shimo" facs="#zone_in4_bcm_3gc">袖うち振りし　心知りきや</l>
+               <l xml:id="waka7_kami" facs="#zone_ktz_1cm_3gc">ものおもふに　たちまふべくも　あらぬ身の</l>
+               <l xml:id="waka7_shimo" facs="#zone_in4_bcm_3gc">そでうちふりし　こゝろしりきや</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka8">
             <head facs="#p008">八　花之宴</head><p>
             <said who="光源氏" toWhom="朧月夜"><lg type="tanka">
-               <l xml:id="waka8_kami" facs="#zone_bf3_rcm_3gc">いつれそと　露のやとりを　わかむらに</l>
-               <l xml:id="waka8_shimo" facs="#zone_amv_rcm_3gc">小笹が原に　風もこそ吹け</l>
+               <l xml:id="waka8_kami" facs="#zone_bf3_rcm_3gc">いづれぞと　つゆのやどりを　わかぬまに</l>
+               <l xml:id="waka8_shimo" facs="#zone_amv_rcm_3gc">おさゝがはらに　風もこそふけ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka9">
             <head facs="#p009">九　葵</head><p>
             <said who="光源氏" toWhom="紫の上"><lg type="tanka">
-               <l xml:id="waka9_kami" facs="#zone_vcy_gdm_3gc">はかりなき　千尋の底の　みるふさの</l>
-               <l xml:id="waka9_shimo" facs="#zone_rtm_hdm_3gc">生ひゆくすゑは　我のみそ見ん</l>
+               <l xml:id="waka9_kami" facs="#zone_vcy_gdm_3gc">はかりなき　ちひろのそこの　見るそこの</l>
+               <l xml:id="waka9_shimo" facs="#zone_rtm_hdm_3gc">おひ行すへは　われのみぞ見ん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka10">
             <head facs="#p010">十　榊</head><p>
             <said who="六条御息所" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka10_kami" facs="#zone_plp_s2m_3gc">神かきに　しるしの杉も　なきものを</l>
-               <l xml:id="waka10_shimo" facs="#zone_ekj_t2m_3gc">いかにまかへて　折れる榊そ</l>
+               <l xml:id="waka10_kami" facs="#zone_plp_s2m_3gc">かみがきは　しるしのすきも　なきものを</l>
+               <l xml:id="waka10_shimo" facs="#zone_ekj_t2m_3gc">いかにまがひて　おれるさかきぞ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka11">
             <head facs="#p011">十一　花散里</head><p>
             <said who="光源氏" toWhom="麗景殿女御"><lg type="tanka">
-               <l xml:id="waka11_kami" facs="#zone_gtv_1hq_3gc">橘の 香をなつかしみ ほととぎす</l>
-               <l xml:id="waka11_shimo" facs="#zone_lwn_bhq_3gc">花散る里に たづねてそとふ</l>
+               <l xml:id="waka11_kami" facs="#zone_gtv_1hq_3gc">たちばなの　香をなつかしみ　ほとゝぎす</l>
+               <l xml:id="waka11_shimo" facs="#zone_lwn_bhq_3gc">花ちるさとを　たづねてそとぶ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka12">
             <head facs="#p012">十二　須磨</head><p>
             <said who="六条御息所" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka12_kami" facs="#zone_h3d_nhq_3gc">うきめかる　伊勢おのあまを　思ひやれ</l>
-               <l xml:id="waka12_shimo" facs="#zone_ow5_nhq_3gc">藻塩垂るてふ　須磨の浦にて</l>
+               <l xml:id="waka12_kami" facs="#zone_h3d_nhq_3gc">うきめかる　いわをのあまを　おもひやれ</l>
+               <l xml:id="waka12_shimo" facs="#zone_ow5_nhq_3gc">もしほたるてふ　すまのうらにて</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka13">
             <head facs="#p013">十三　明石</head><p>
             <said who="光源氏" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka13_kami" facs="#zone_v4t_13q_3gc">秋の夜の　月毛の駒よ　我かこふる</l>
-               <l xml:id="waka13_shimo" facs="#zone_pjg_b3q_3gc">雲井をかけれ　時の間もみん</l>
+               <l xml:id="waka13_kami" facs="#zone_v4t_13q_3gc">あきのよの　つきけのこまに　わがこふる</l>
+               <l xml:id="waka13_shimo" facs="#zone_pjg_b3q_3gc">くもゐをかけれ　ときのまを見ん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka14">
             <head facs="#p014">十四　澪標</head><p>
             <said who="明石の君" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka14_kami" facs="#zone_j11_l3q_3gc">数ならて　難波のことも　かひなきに</l>
-               <l xml:id="waka14_shimo" facs="#zone_ygm_l3q_3gc">なにみをつくし　思ひ初けん</l>
+               <l xml:id="waka14_kami" facs="#zone_j11_l3q_3gc">かずならで　なにはのことも　かひなきに</l>
+               <l xml:id="waka14_shimo" facs="#zone_ygm_l3q_3gc">なにみをつくし　おもひそめけん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka15">
             <head facs="#p015">十五　蓬生</head><p>
             <said who="光源氏" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka15_kami" facs="#zone_hrt_djq_3gc">尋ねても　我こそとはめ　道もなく</l>
-               <l xml:id="waka15_shimo" facs="#zone_bvh_2jq_3gc">深き蓬の　もとの心を</l>
+               <l xml:id="waka15_kami" facs="#zone_hrt_djq_3gc">たづねても　われこそとはめ　道もなし</l>
+               <l xml:id="waka15_shimo" facs="#zone_bvh_2jq_3gc">ふかきよもぎが　もとのこゝろを</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka16">
             <head facs="#p016">十六　関屋</head><p>
             <said who="空蝉" toWhom="光源氏"><lg type="tanka">   
-               <l xml:id="waka16_kami" facs="#zone_v5m_yjq_3gc">逢坂の　関やいかなる　関なれは</l>
-               <l xml:id="waka16_shimo" facs="#zone_h4z_yjq_3gc">しけき嘆きの　中をわくらむ</l>
+               <l xml:id="waka16_kami" facs="#zone_v5m_yjq_3gc">あふざかの　せきやいかなる　せきなれば</l>
+               <l xml:id="waka16_shimo" facs="#zone_h4z_yjq_3gc">しげきなさけの　なかをわくらん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka17">
             <head facs="#p017">十七　絵合</head><p>
             <said who="光源氏" toWhom="紫の上"><lg type="tanka">
-               <l xml:id="waka17_kami" facs="#zone_mz2_mkq_3gc">憂きめ見し　その折よりも　今日はまた</l>
-               <l xml:id="waka17_shimo" facs="#zone_tgw_mkq_3gc">過にしかたに　かへる涙か</l>
+               <l xml:id="waka17_kami" facs="#zone_mz2_mkq_3gc">うきめ見し　そのおりよりも　けふはまた</l>
+               <l xml:id="waka17_shimo" facs="#zone_tgw_mkq_3gc">すぎにしかたに　かへるなみだか</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka18">
             <head facs="#p018">十八　松風</head><p>
             <said who="明石の尼君" toWhom="明石の尼君"><lg type="tanka">
-               <l xml:id="waka18_kami" facs="#zone_jdd_ykq_3gc">身をかへて　一人帰れる　ふるさとに</l>
-               <l xml:id="waka18_shimo" facs="#zone_zrb_1lq_3gc">聞きしに似たる　松風そ吹く</l>
+               <l xml:id="waka18_kami" facs="#zone_jdd_ykq_3gc">みをかへて　ひとりかへれる　ふるさとに</l>
+               <l xml:id="waka18_shimo" facs="#zone_zrb_1lq_3gc">きゝにしにたる　まつかぜぞふく</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka19">
             <head facs="#p019">十九　薄雲</head><p>
             <said who="光源氏" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka19_kami" facs="#zone_gbd_rlq_3gc">入り日さす　峰にたなびく　薄雲は</l>
-               <l xml:id="waka19_shimo" facs="#zone_r4t_rlq_3gc">もの思ふ袖に　色やまがえる</l>
+               <l xml:id="waka19_kami" facs="#zone_gbd_rlq_3gc">いり日さす　みねにたなひく　うすくもは</l>
+               <l xml:id="waka19_shimo" facs="#zone_r4t_rlq_3gc">ものおもふそでに　いろやまがへる</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka20">
             <head facs="#p020">二十　朝顔</head><p>
             <said who="光源氏" toWhom="朝顔の君"><lg type="tanka">
-               <l xml:id="waka20_kami" facs="#zone_nbm_mmq_3gc">見し折の　露忘られぬ　朝顔の</l>
-               <l xml:id="waka20_shimo" facs="#zone_cmb_nmq_3gc">花の盛りは　過やしぬらむ</l>
+               <l xml:id="waka20_kami" facs="#zone_nbm_mmq_3gc">みしおりの　つゆわすられぬ　あさかほの</l>
+               <l xml:id="waka20_shimo" facs="#zone_cmb_nmq_3gc">はなのさかりは　すぎやしぬらん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka21">
             <head facs="#p021">二十一　乙女</head><p>
             <said who="光源氏" toWhom="筑紫の五節"><lg type="tanka">
-               <l xml:id="waka21_kami" facs="#zone_uqp_xmq_3gc">をとめ子か　神さひぬらし　あまつ袖</l>
-               <l xml:id="waka21_shimo" facs="#zone_rfc_ymq_3gc">古き世の友　よはひ過ぬれは</l>
+               <l xml:id="waka21_kami" facs="#zone_uqp_xmq_3gc">おとめごか　かみさひぬらし　あまつそで</l>
+               <l xml:id="waka21_shimo" facs="#zone_rfc_ymq_3gc">ふるきよのとも　よわひへぬれは</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka22">
-            <head facs="#p022">二十二　玉蔓（玉かつら）</head><p>
+            <head facs="#p022">二十二　玉葛</head><p>
             <said who="光源氏" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka22_kami" facs="#zone_dbg_3nq_3gc">恋ひわたる　身はそれなれと　玉かつら</l>
-               <l xml:id="waka22_shimo" facs="#zone_wjt_3nq_3gc">いかなるすちを　尋きつらし</l>
+               <l xml:id="waka22_kami" facs="#zone_dbg_3nq_3gc">こひわたる　身はそれなれと　たまかつら</l>
+               <l xml:id="waka22_shimo" facs="#zone_wjt_3nq_3gc">いかなるすぢを　たづねきぬらん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka23">
             <head facs="#p023">二十三　初音</head><p>
             <said who="明石の君" toWhom="明石の姫君"><lg type="tanka">
-               <l xml:id="waka23_kami" facs="#zone_gd3_tnq_3gc">年月を　松にひかれて　ふる人に</l>
-               <l xml:id="waka23_shimo" facs="#zone_yhs_tnq_3gc">今日うぐいすの　初音聞かせよ</l>
+               <l xml:id="waka23_kami" facs="#zone_gd3_tnq_3gc">としつきを　まつにひかれて　ふるひとに</l>
+               <l xml:id="waka23_shimo" facs="#zone_yhs_tnq_3gc">けふうぐひすの　はつねきかせよ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka24">
             <head facs="#p024">二十四　胡蝶</head><p>
             <said who="紫の上" toWhom="秋好中宮"><lg type="tanka">
-               <l xml:id="waka24_kami" facs="#zone_h4c_h4q_3gc">花園の　胡蝶をさへや　した草に</l>
-               <l xml:id="waka24_shimo" facs="#zone_d1q_h4q_3gc">秋待つ虫は　うとく見るらん</l>
+               <l xml:id="waka24_kami" facs="#zone_h4c_h4q_3gc">はなぞのゝ　こてふをさえや　したくさに</l>
+               <l xml:id="waka24_shimo" facs="#zone_d1q_h4q_3gc">あきまつむしは　うとく見るらん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka25">
             <head facs="#p025">二十五　蛍</head><p>
             <said who="玉鬘" toWhom="蛍兵部卿宮"><lg type="tanka">
-               <l xml:id="waka25_kami" facs="#zone_i3p_mqq_3gc">声はせて　身をのみ焦かす　蛍こそ</l>
-               <l xml:id="waka25_shimo" facs="#zone_dwz_mqq_3gc">言ふよりまさる　思ひなるらめ</l>
+               <l xml:id="waka25_kami" facs="#zone_i3p_mqq_3gc">こへはせて　みをのみこがす　ほたるこそ</l>
+               <l xml:id="waka25_shimo" facs="#zone_dwz_mqq_3gc">いふよりまさる　おもひなるらん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka26">
             <head facs="#p026">二十六　常夏</head><p>
             <said who="光源氏" toWhom="玉鬘"><lg type="tanka">
-               <l xml:id="waka26_kami" facs="#zone_k4p_ltq_3gc">なてしこの　とこなつかしき　色をみは</l>
-               <l xml:id="waka26_shimo" facs="#zone_u1c_mtq_3gc">もとの垣根の　人や尋し</l>
+               <l xml:id="waka26_kami" facs="#zone_k4p_ltq_3gc">なてしこの　とこなつかしき　いろを見ば</l>
+               <l xml:id="waka26_shimo" facs="#zone_u1c_mtq_3gc">もとのかきねを　ひとやたつねん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka27">
             <head facs="#p027">二十七　篝火</head><p>
             <said who="光源氏" toWhom="玉鬘"><lg type="tanka">
-               <l xml:id="waka27_kami" facs="#zone_ebt_vtq_3gc">かかり火に　たちそふ恋の　煙こそ</l>
-               <l xml:id="waka27_shimo" facs="#zone_t4d_wtq_3gc">世には絶えせぬ　炎なりけれ</l>
+               <l xml:id="waka27_kami" facs="#zone_ebt_vtq_3gc">かゞりびに　たちそふこひの　けふりこそ</l>
+               <l xml:id="waka27_shimo" facs="#zone_t4d_wtq_3gc">よにはたへせぬ　ほのふなるらん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka28">
             <head facs="#p028">二十八　野分</head><p>
             <said who="夕霧" toWhom="雲居雁"><lg type="tanka">
-               <l xml:id="waka28_kami" facs="#zone_odc_f5q_3gc">風騒ぎ　むら雲まがふ　夕べにも</l>
-               <l xml:id="waka28_shimo" facs="#zone_vxp_f5q_3gc">忘るる間なく　忘られぬ君</l>
+               <l xml:id="waka28_kami" facs="#zone_odc_f5q_3gc">かぜさわぎ　むらくもまよふ　ゆふべには</l>
+               <l xml:id="waka28_shimo" facs="#zone_vxp_f5q_3gc">わするゝまなく　わすられぬきみ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka29">
             <head facs="#p029">二十九　御幸</head><p>
             <said who="光源氏" toWhom="冷泉帝"><lg type="tanka">
-               <l xml:id="waka29_kami" facs="#zone_obf_s5q_3gc">小塩山　みゆき積もれる　松原は</l>
-               <l xml:id="waka29_shimo" facs="#zone_mxr_s5q_3gc">今日はかりなる　跡やなからん</l>
+               <l xml:id="waka29_kami" facs="#zone_obf_s5q_3gc">おしほ山　みゆきつもれる　まつはらに</l>
+               <l xml:id="waka29_shimo" facs="#zone_mxr_s5q_3gc">けふばかりなる　あとやなからん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka30">
-            <head facs="#p030">三十　藤袴</head><p>
+            <head facs="#p030">三十　蘭</head><p>
             <said who="夕霧" toWhom="玉鬘"><lg type="tanka">
-               <l xml:id="waka30_kami" facs="#zone_bpb_3vq_3gc">同し野の　露にやぬるる　藤はかま</l>
-               <l xml:id="waka30_shimo" facs="#zone_uq4_3vq_3gc">あはれはかけよ　かことはかりも</l>
+               <l xml:id="waka30_kami" facs="#zone_bpb_3vq_3gc">おなしのゝ　つゆにやふるゝ　ふぢばかま</l>
+               <l xml:id="waka30_shimo" facs="#zone_uq4_3vq_3gc">あわれはかけよ　かことはかりは</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka31">
-            <head facs="#p031">三十一　真木柱</head><p>
+            <head facs="#p031">三十一　巻柱</head><p>
                <said who="真木柱" toWhom="北の方"><lg type="tanka">
-               <l xml:id="waka31_kami" facs="#zone_ebs_vvq_3gc">今はとて　宿かれるとも　馴れ来つる</l>
-               <l xml:id="waka31_shimo" facs="#zone_xbg_wvq_3gc">真木の柱よ　我を忘るな</l>
+               <l xml:id="waka31_kami" facs="#zone_ebs_vvq_3gc">いまはとて　やとかれぬとも　なれきつる</l>
+               <l xml:id="waka31_shimo" facs="#zone_xbg_wvq_3gc">まきのはしらよ　われをわするな</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka32">
-            <head facs="#p032">三十二　梅かえ</head><p>
+            <head facs="#p032">三十二　梅枝</head><p>
             <said who="朝顔の君" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka32_kami" facs="#zone_e3p_fwq_3gc">花の香は　散りにし枝に　とまらねと</l>
-               <l xml:id="waka32_shimo" facs="#zone_ucc_gwq_3gc">うつらん袖に　浅くしまめや</l>
+               <l xml:id="waka32_kami" facs="#zone_e3p_fwq_3gc">はなのかは　ちりにしえだに　とまらねど</l>
+               <l xml:id="waka32_shimo" facs="#zone_ucc_gwq_3gc">うつらんそてに　あさくしまめや</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka33">
-            <head facs="#p033">三十三　藤のうら葉</head><p>
+            <head facs="#p033">三十三　藤裏葉</head><p>
             <said who="不明" toWhom="不明"><lg type="tanka">
-               <l xml:id="waka33_kami" facs="#zone_jhv_rwq_3gc">春日さす　藤の裏葉の　うちとけて</l>
-               <l xml:id="waka33_shimo" facs="#zone_nfl_swq_3gc">君し思はは　我も頼まん</l>
+               <l xml:id="waka33_kami" facs="#zone_jhv_rwq_3gc">はるひさす　ふぢのうらはの　うちとけて</l>
+               <l xml:id="waka33_shimo" facs="#zone_nfl_swq_3gc">きみしおもはゝ　われもたのまん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka34">
             <head facs="#p034">三十四　若菜-上</head><p>
             <said who="光源氏" toWhom="玉鬘"><lg type="tanka">
-               <l xml:id="waka34_kami" facs="#zone_t54_syq_3gc">小松原　末のよはひに　引かれてや</l>
-               <l xml:id="waka34_shimo" facs="#zone_ftd_tyq_3gc">野辺の若菜も　年を摘むべき</l>
+               <l xml:id="waka34_kami" facs="#zone_t54_syq_3gc">こまつばら　すへのよはひに　ひかれてや</l>
+               <l xml:id="waka34_shimo" facs="#zone_ftd_tyq_3gc">のべのわかなも　としをつむべき</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka35">
             <head facs="#p035">三十五　若菜-下</head><p>
             <said who="女三の宮" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka35_kami" facs="#zone_dmj_dzq_3gc">夕闇は　道たとたとし　月待ちて</l>
-               <l xml:id="waka35_shimo" facs="#zone_tl1_2zq_3gc">かへれ我か背子　その間にも見ん</l>
+               <l xml:id="waka35_kami" facs="#zone_dmj_dzq_3gc">ゆふやみは　みちたどくし　つきまちて</l>
+               <l xml:id="waka35_shimo" facs="#zone_tl1_2zq_3gc">かへれわがせこ　そのまにも見ん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka36">
             <head facs="#p036">三十六　柏木</head><p>
             <said who="柏木" toWhom="女三の宮"><lg type="tanka">
-               <l xml:id="waka36_kami" facs="#zone_qnf_pzq_3gc">今はとて　燃えん煙も　むすほほれ</l>
-               <l xml:id="waka36_shimo" facs="#zone_kft_pzq_3gc">絶えぬ思ひの　なをや残らむ</l>
+               <l xml:id="waka36_kami" facs="#zone_qnf_pzq_3gc">いまはとて　もへぬけふりの　むすぼゝれ</l>
+               <l xml:id="waka36_shimo" facs="#zone_kft_pzq_3gc">たへぬおもひの　なをやのこらん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka37">
             <head facs="#p037">三十七　横笛</head><p>
             <said who="夕霧" toWhom="一条御息所"><lg type="tanka">
-               <l xml:id="waka37_kami" facs="#zone_od4_b1r_3gc">横笛の　しらへはことに　変はらぬを</l>
-               <l xml:id="waka37_shimo" facs="#zone_d4d_c1r_3gc">むなしくなりし　音こそ尽きせぬ</l>
+               <l xml:id="waka37_kami" facs="#zone_od4_b1r_3gc">よこふへの　しらべはことに　かはらぬを</l>
+               <l xml:id="waka37_shimo" facs="#zone_d4d_c1r_3gc">むなしくなりし　ねこそつきせき</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka38">
             <head facs="#p038">三十八　鈴虫</head><p>
             <said who="不明" toWhom="不明"><lg type="tanka">
-               <l xml:id="waka38_kami" facs="#zone_flv_m1r_3gc">心もて　草のやとりを　いとへとも</l>
-               <l xml:id="waka38_shimo" facs="#zone_q2g_n1r_3gc">なを鈴虫の　声そふりせぬ</l>
+               <l xml:id="waka38_kami" facs="#zone_flv_m1r_3gc">こゝろもて　くさのやとりを　いとへども</l>
+               <l xml:id="waka38_shimo" facs="#zone_q2g_n1r_3gc">なをすゝむしの　こゑぞふりせぬ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka39">
             <head facs="#p039">三十九　夕霧</head><p>
             <said who="夕霧" toWhom="女二の宮（落葉の宮）"><lg type="tanka">
-               <l xml:id="waka39_kami" facs="#zone_nlv_z1r_3gc">山里の　あはれを添ふる　夕霧に</l>
-               <l xml:id="waka39_shimo" facs="#zone_zhm_1br_3gc">立ち出ん空も　なきここちして</l>
+               <l xml:id="waka39_kami" facs="#zone_nlv_z1r_3gc">山ざとの　あはれをそふる　ゆふぎりに</l>
+               <l xml:id="waka39_shimo" facs="#zone_zhm_1br_3gc">たち出んかたも　なきこゝちして</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka40">
             <head facs="#p040">四十　御法</head><p>
             <said who="紫の上" toWhom="花散里"><lg type="tanka">
-               <l xml:id="waka40_kami" facs="#zone_h3z_3br_3gc">絶えぬへき 御法なからそ 頼まるる</l>
-               <l xml:id="waka40_shimo" facs="#zone_mbl_jbr_3gc">世々にとむすふ 中の契りを</l>
+               <l xml:id="waka40_kami" facs="#zone_h3z_3br_3gc">たへぬべき　みのりながらぞ　たのまるゝ</l>
+               <l xml:id="waka40_shimo" facs="#zone_mbl_jbr_3gc">よゝにとむすふ　中のちぎりを</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka41">
             <head facs="#p041">四十一　幻</head><p>
             <said who="光源氏" toWhom="光源氏"><lg type="tanka">
-               <l xml:id="waka41_kami" facs="#zone_lxm_zbr_3gc">大空を　かよふ幻　夢にたに</l>
-               <l xml:id="waka41_shimo" facs="#zone_dgy_zbr_3gc">見えこぬ玉の　ゆくゑたつねよ</l>
+               <l xml:id="waka41_kami" facs="#zone_lxm_zbr_3gc">おふぞらを　かよふまぼろし　ゆめにだに</l>
+               <l xml:id="waka41_shimo" facs="#zone_dgy_zbr_3gc">見へこぬたまの　ゆくゑたつねよ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka42">
             <head facs="#p042">四十二　雲隠</head><p>
             <said who="不明" toWhom="不明"><lg type="tanka">
-               <l xml:id="waka42_kami" facs="#zone_etc_3cr_3gc">不明</l>
-               <l xml:id="waka42_shimo" facs="#zone_oxq_3cr_3gc">不明</l>
+               <l xml:id="waka42_kami" facs="#zone_etc_3cr_3gc">いつくにか　くもかくれけん　よもにみつ</l>
+               <l xml:id="waka42_shimo" facs="#zone_oxq_3cr_3gc">ひかりはつきの　なのみのこりて</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka43">
             <head facs="#p043">四十三　匂宮</head><p>
             <said who="薫" toWhom="薫"><lg type="tanka">
-               <l xml:id="waka43_kami" facs="#zone_alg_wcr_3gc">おほつかな　誰れにとはまし　いかにして</l>
-               <l xml:id="waka43_shimo" facs="#zone_sqt_wcr_3gc">初めも果ても　知らぬ我身は</l>
+               <l xml:id="waka43_kami" facs="#zone_alg_wcr_3gc">おぼつかな　たれにとはまじ　いかにして</l>
+               <l xml:id="waka43_shimo" facs="#zone_sqt_wcr_3gc">はしめもはても　しらぬわかみを</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka44">
             <head facs="#p044">四十四　紅梅</head><p>
             <said who="紅梅大納言" toWhom="勾宮"><lg type="tanka">
-               <l xml:id="waka44_kami" facs="#zone_dgq_hdr_3gc">心ありて　風のにほはす　園の梅に</l>
-               <l xml:id="waka44_shimo" facs="#zone_a2b_3dr_3gc">まづ鴬の　とはにやあるへき</l>
+               <l xml:id="waka44_kami" facs="#zone_dgq_hdr_3gc">こゝろありて　かぜににほはす　そのゝ梅に</l>
+               <l xml:id="waka44_shimo" facs="#zone_a2b_3dr_3gc">まづうくひすの　とわすやあるべき</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka45">
-            <head facs="#p045">四十五　竹河</head><p>
+            <head facs="#p045">四十五　竹川</head><p>
             <said who="薫" toWhom="玉鬘"><lg type="tanka">
-               <l xml:id="waka45_kami" facs="#zone_tvk_tdr_3gc">たけ川の 橋うち出し 一節に</l>
-               <l xml:id="waka45_shimo" facs="#zone_vnb_5dr_3gc">深き心の そとはしりきや</l>
+               <l xml:id="waka45_kami" facs="#zone_tvk_tdr_3gc">たけかはの　はしうちいでし　ひとふしに</l>
+               <l xml:id="waka45_shimo" facs="#zone_vnb_5dr_3gc">ふかきこゝろの　そこはしりきや</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka46">
             <head facs="#p046">四十六　橋姫</head><p>
             <said who="薫" toWhom="大君"><lg type="tanka">
-               <l xml:id="waka46_kami" facs="#zone_z4h_22r_3gc">橋姫の　心をくみて　たかせさす</l>
-               <l xml:id="waka46_shimo" facs="#zone_mnb_f2r_3gc">さほをしづくに　袖そ濡れぬる</l>
+               <l xml:id="waka46_kami" facs="#zone_z4h_22r_3gc">はしひめの　こゝろをくみて　たかせさす</l>
+               <l xml:id="waka46_shimo" facs="#zone_mnb_f2r_3gc">さほのしづくに　そでぞぬれぬる</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka47">
             <head facs="#p047">四十七　推本</head><p>
             <said who="薫" toWhom="薫"><lg type="tanka">
-               <l xml:id="waka47_kami" facs="#zone_kms_42r_3gc">立ち寄らむ 陰とたのみし 椎がもと</l>
-               <l xml:id="waka47_shimo" facs="#zone_iq2_p2r_3gc">むなしき床に なりにけるかな</l>
+               <l xml:id="waka47_kami" facs="#zone_kms_42r_3gc">たちよらん　かげとたのみし　しいがもと</l>
+               <l xml:id="waka47_shimo" facs="#zone_iq2_p2r_3gc">むなしきとこに　なりにけるかな</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka48">
             <head facs="#p048">四十八　総角</head><p>
             <said who="薫" toWhom="大君"><lg type="tanka">
-               <l xml:id="waka48_kami" facs="#zone_vwj_y2r_3gc">あけまきに　長き契りを　結ひこめ</l>
-               <l xml:id="waka48_shimo" facs="#zone_t5f_z2r_3gc">同し所に　よりも会はなん</l>
+               <l xml:id="waka48_kami" facs="#zone_vwj_y2r_3gc">あけまきに　ながきちぎりを　むすびこめ</l>
+               <l xml:id="waka48_shimo" facs="#zone_t5f_z2r_3gc">おなしところに　よりもあはなん</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka49">
-            <head facs="#p049">四十九　さはらひ</head><p>
+            <head facs="#p049">四十九　早蕨</head><p>
             <said who="中君" toWhom="阿闍梨"><lg type="tanka">
-               <l xml:id="waka49_kami" facs="#zone_t5x_jfr_3gc">この春は　たれにかみけん　亡き人の</l>
-               <l xml:id="waka49_shimo" facs="#zone_hcl_kfr_3gc">かたみに摘める　峰のさはらひ</l>
+               <l xml:id="waka49_kami" facs="#zone_t5x_jfr_3gc">このはるは　たれにかみせん　なきひとの</l>
+               <l xml:id="waka49_shimo" facs="#zone_hcl_kfr_3gc">かた身につめる　みねのさはらび</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka50">
-            <head facs="#p050">五十　やとり木</head><p>
+            <head facs="#p050">五十　宿木</head><p>
             <said who="薫" toWhom="薫"><lg type="tanka">
-               <l xml:id="waka50_kami" facs="#zone_xz3_5fr_3gc">やとり木と　思ひ出すは　このもとの</l>
-               <l xml:id="waka50_shimo" facs="#zone_mky_5fr_3gc">旅寝もいかに　さひしからまし</l>
+               <l xml:id="waka50_kami" facs="#zone_xz3_5fr_3gc">やどりきと　おもひいですは　このもとの</l>
+               <l xml:id="waka50_shimo" facs="#zone_mky_5fr_3gc">たひねもいかに　さびしからまし</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka51">
-            <head facs="#p051">五十一　東屋</head><p>
+            <head facs="#p051">五十一　四阿</head><p>
             <said who="薫" toWhom="薫"><lg type="tanka">
-               <l xml:id="waka51_kami" facs="#zone_nb4_4gr_3gc">さしとむる　むくらやしるき　東屋の</l>
-               <l xml:id="waka51_shimo" facs="#zone_nnx_4gr_3gc">あまりほど降る　雨そそきかな</l>
+               <l xml:id="waka51_kami" facs="#zone_nb4_4gr_3gc">さしとむる　むくらやしげき　あづまやの</l>
+               <l xml:id="waka51_shimo" facs="#zone_nnx_4gr_3gc">あまりほどふる　あまそゝぎかな</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka52">
             <head facs="#p052">五十二　浮舟</head><p>
             <said who="浮舟" toWhom="勾宮"><lg type="tanka">
-               <l xml:id="waka52_kami" facs="#zone_wkn_wgr_3gc">橘の　小島の色は　変はらしを</l>
-               <l xml:id="waka52_shimo" facs="#zone_cb1_xgr_3gc">この浮舟そ　行方知られぬ</l>
+               <l xml:id="waka52_kami" facs="#zone_wkn_wgr_3gc">たちばなの　こしまのいろは　かはらしを</l>
+               <l xml:id="waka52_shimo" facs="#zone_cb1_xgr_3gc">このうきふねぞ　ゆくえしられぬ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka53">
             <head facs="#p053">五十三　蜻蛉</head><p>
             <said who="薫" toWhom="薫"><lg type="tanka">
-               <l xml:id="waka53_kami" facs="#zone_hbg_ghr_3gc">ありと見て　手にはとられす　見れはまた</l>
-               <l xml:id="waka53_shimo" facs="#zone_qxt_ghr_3gc">行方も知らす　消えしかけろふ</l>
+               <l xml:id="waka53_kami" facs="#zone_hbg_ghr_3gc">ありと見て　手にはとられず　みればまた</l>
+               <l xml:id="waka53_shimo" facs="#zone_qxt_ghr_3gc">ゆくゑもしらず　見へしかげろふ</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka54">
             <head facs="#p054">五十四　手習</head><p>
             <said who="浮舟" toWhom="浮舟"><lg type="tanka">
-               <l xml:id="waka54_kami" facs="#zone_jqm_phr_3gc">身を投けし　涙の川の　早き瀬を</l>
-               <l xml:id="waka54_shimo" facs="#zone_hrw_phr_3gc">しからみかけて　誰れか止めし</l>
+               <l xml:id="waka54_kami" facs="#zone_jqm_phr_3gc">身をなげし　なみだの河の　はやきせを</l>
+               <l xml:id="waka54_shimo" facs="#zone_hrw_phr_3gc">しがらみかけて　たれかとゞめし</l>
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka55">
             <head facs="#p055">五十五　夢之浮橋</head><p>
             <said who="薫" toWhom="浮舟"><lg type="tanka">
-               <l xml:id="waka55_kami" facs="#zone_m4k_yhr_3gc">のりの師と　尋ぬる道を　しるへにて</l>
-               <l xml:id="waka55_shimo" facs="#zone_erw_yhr_3gc">思はぬ山に　踏みまとふかな</l>
+               <l xml:id="waka55_kami" facs="#zone_m4k_yhr_3gc">のりのしと　たづぬるみちを　しるべにて</l>
+               <l xml:id="waka55_shimo" facs="#zone_erw_yhr_3gc">おもはぬ山に　ふみまよふかな</l>
             </lg></said></p>
          </div>
       </body>
