@@ -530,7 +530,7 @@
             </lg></said></p>
          </div>
          <div type="waka" xml:id="waka3">
-            <head facs="#p003">三　空蝉（うつせみ）</head><p>
+            <head facs="#p003">三　空蝉</head><p>
             <said who="光源氏" toWhom="空蝉"><lg type="tanka">
                <l xml:id="waka3_kami" facs="#zone_d1c_5yl_3gc">うつせみの　身をかへてけり　木のもとに</l>
                <l xml:id="waka3_shimo" facs="#zone_kq4_5yl_3gc">なを人からの　なつかしきかな</l>
